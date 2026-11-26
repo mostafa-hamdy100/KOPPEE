@@ -1,0 +1,228 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+
+:root {
+    /* =====(Base) ===== */
+    --primary: #da9f5b;
+    --light: #fffbf2;
+    --dark: #33211d;
+    --dark-section: #301e1a;
+    --white: #ffffff;
+    --text-gray: #6b6a63;
+
+    /* ===== Navbar ===== */
+    --nav-logo: var(--white);
+    --nav-link: var(--white);
+    --nav-link-active: var(--primary);
+
+    /* ===== Hero ===== */
+    --hero-bg: #2d1f1e;
+    --hero-subtitle: var(--primary);
+    --hero-title: var(--white);
+    --hero-since: var(--white);
+    --hero-arrows: var(--white);
+
+    /* =====(About / Services / Menu / Testimonial) ===== */
+    --section-line: var(--primary);
+    --section-label: var(--primary);
+    --section-title: var(--dark);
+
+    /* ===== About ===== */
+    --about-heading: var(--dark);
+    --about-bold-text: var(--dark);
+    --about-text: var(--text-gray);
+    --about-list-text: var(--dark);
+    --about-check-icon: var(--primary);
+    --about-btn-dark-bg: var(--dark);
+    --about-btn-dark-text: var(--white);
+    --about-btn-bg: var(--primary);
+    --about-btn-text: var(--white);
+
+    /* ===== Services ===== */
+    --service-icon-bg: var(--primary);
+    --service-icon: var(--dark);
+    --service-title: var(--dark);
+    --service-text: var(--text-gray);
+
+    /* ===== Offer (50% OFF) ===== */
+    --offer-bg: var(--dark-section);
+    --offer-percent: var(--primary);
+    --offer-title: var(--white);
+    --offer-text: var(--white);
+    --offer-input-bg: var(--white);
+    --offer-input-text: #999999;
+    --offer-btn-bg: var(--primary);
+    --offer-btn-text: var(--white);
+
+    /* ===== Menu & Pricing ===== */
+    --menu-heading: var(--dark);
+    --menu-price-bg: var(--primary);
+    --menu-price-text: var(--white);
+    --menu-item-title: var(--dark);
+    --menu-item-text: var(--text-gray);
+
+    /* ===== Book Your Table ===== */
+    --book-bg: var(--dark);
+    --book-percent: var(--primary);
+    --book-title: var(--white);
+    --book-text: var(--white);
+    --book-check-icon: var(--primary);
+    --book-input-border: var(--primary);
+    --book-input-text: #8a7a74;
+    --book-btn-bg: var(--primary);
+    --book-btn-text: var(--white);
+
+    /* ===== Testimonial ===== */
+    --client-name: var(--dark);
+    --client-profession: var(--text-gray);
+    --client-text: var(--text-gray);
+    --dot-active: var(--dark);
+    --dot-inactive: var(--primary);
+
+    /* ===== Footer ===== */
+    --footer-bg: var(--dark-section);
+    --footer-heading: var(--white);
+    --footer-text: var(--white);
+    --footer-icon: var(--primary);
+    --footer-social-border: var(--white);
+    --footer-input-bg: var(--white);
+    --footer-btn-bg: var(--primary);
+    --footer-btn-text: var(--white);
+    --footer-link: var(--primary);
+    --scroll-top-bg: var(--primary);
+    --scroll-top-icon: var(--white);
+}
+
+body {
+    min-height: 8000px;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+}
+
+.relative {
+    position: relative
+}
+
+.absolute {
+    position: absolute;
+}
+
+.flex {
+    display: flex;
+}
+
+.justify_content {
+    justify-content: space-between;
+}
+
+.items_center {
+    align-items: center;
+}
+
+.container {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.align_text {
+    text-align: center;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.flex_column {
+    flex-direction: column;
+}
+
+.center {
+    justify-items: center;
+}
+
+/* ====header==== */
+.header {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(50, 37, 36, 0.6), rgba(50, 37, 36, 0.6)),
+        url("../img/carousel-1.jpg");
+    background-size: 100vw;
+}
+
+
+.nav_btns {
+    margin: 0% 5%;
+}
+
+.links {
+    margin: 0px 15px;
+    text-decoration: none;
+}
+
+.down_arrow {
+    color: var(--white);
+}
+
+.header .logo {
+    margin: 0px 14px;
+    font-size: 2rem;
+    font-weight: bolder;
+    color: var(--light);
+}
+
+
+.header .nav_btns ul {
+    font-weight: 650;
+    font-size: 0.8rem;
+    list-style: none;
+    color: var(--nav-link);
+    gap: 20px;
+}
+
+.header .links .active {
+    color: var(--nav-link-active);
+}
+
+/* ===hero=== */
+.hero {
+    margin: 10%;
+    color: var(--white);
+}
+
+.hero_subtitle {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--hero-subtitle);
+}
+
+.hero_title {
+    font-size: 6rem;
+    font-weight: bold;
+    color: var(--white);
+}
+
+.hero_date {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--white);
+}
+
+.overlay_buttom {
+    width: 100%;
+
+}
+
+@media (max-width: 767px) {
+    .header {
+        min-height: 50vh;
+    }
+
+    header>.navbar {
+        flex-direction: column;
+        padding-top: 5px;
+        padding-bottom: 15px;
+    }
+}
