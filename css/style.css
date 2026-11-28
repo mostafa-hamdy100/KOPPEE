@@ -356,6 +356,137 @@ header {
     color: var(--service-text);
 }
 
+
+/* ==== sale ====*/
+.sale {
+    height: 80vh;
+    width: 100%;
+    background:
+        linear-gradient(rgba(51, 33, 29, 0.9), rgba(51, 33, 29, 0.9)),
+        url("../img/bg.jpg");
+    background-size: 100vw;
+}
+
+.sale_per {
+    color: var(--offer-percent);
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 5px auto;
+}
+
+.sale_day {
+    margin: 0 auto;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+}
+
+.sale_desc {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.sale_form {
+    gap: 0;
+}
+
+.sale input {
+    padding: 10px;
+    width: 100%;
+}
+
+.sale button {
+    width: 50%;
+    background-color: var(--offer-btn-bg);
+}
+
+.sale input,
+button {
+    height: 44px;
+    border: none;
+    margin: 0;
+}
+
+/* ==== menu & pricing ==== */
+.pricing .container {
+    margin: 30px auto;
+    max-width: 80%;
+}
+
+.menu_and_pricing .container {
+    gap: 10px;
+}
+
+.menu_title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #da9f5b;
+    margin: 0px auto;
+}
+
+.menu_subtitle {
+    font-size: 2.6rem;
+    font-weight: bold;
+    color: #2d1f1e;
+    margin: 5px auto;
+}
+
+.menu_heading {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.menu_photo img {
+    width: 80%;
+    border-radius: 50%;
+}
+
+.item_title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 0 auto;
+    color: var(--menu-item-title);
+}
+
+.hot_drinks,
+.cold_drinks {
+    gap: 10px;
+}
+
+.item_desc {
+    color: var(--menu-item-text);
+}
+
+.item_price {
+    padding: 10px;
+    border-radius: 50%;
+    background-color: var(--service-icon-bg);
+    max-width: 40px;
+    height: 40px;
+    left: 75px;
+    top: 1%;
+}
+
+/* .i1_price {
+    left: 200px;
+    top: 2760px;
+}
+
+.i2_price {
+    left: 200px;
+    top: 2875px;
+}
+
+.i3_price {
+    left: 200px;
+    top: 3000px;
+}
+
+.i4_price {
+    left: 75px;
+    top: 1%;
+} */
+
 @media (max-width: 767px) {
     .header {
         min-height: 50vh;
@@ -385,7 +516,15 @@ header {
         width: 50%;
     }
 
+    .vision {
+        width: 100%;
+    }
+
     .products .container {
+        flex-wrap: wrap;
+    }
+
+    .pricing .container {
         flex-wrap: wrap;
     }
 }
