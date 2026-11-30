@@ -11,7 +11,7 @@
 </head>
 
 <body>
-    <header class="header relative flex flex_column">
+    <header class="header relative flex flex_column" id="my_header">
         <div class="navbar flex justify_content items_center">
             <div class="logo_word">
                 <p class="logo">KOPPEE</p>
@@ -162,8 +162,9 @@
             </div>
         </section>
     </section>
-    <section class="sale relative flex items_center center">
-        <div class="container flex align_text flex_column justify_content items_center">
+    <section class="sale relative flex items_center center has-overlay">
+        <!-- <div class="overlay-top"></div> -->
+        <div class="container">
             <p class="sale_per">50% OFF</p>
             <p class="sale_day">Sunday Special Offer</p>
             <p class="sale_desc">Only for Sunday from 1st Jan to 30th Jan 2045</p>
@@ -188,9 +189,7 @@
                     <div class="flex justify_content items_center relative">
                         <div class="menu_photo">
                             <img src="./img/menu-1.jpg" alt="coffe">
-                        </div>
-                        <div class="item_price flex justify_content items_center absolute center">
-                            <p>$5</p>
+                            <span class="item_price flex justify_content items_center absolute center">$5</span>
                         </div>
                         <div>
                             <p class="item_title">Black Coffe</p>
@@ -389,7 +388,7 @@
             </div>
         </section>
     </section>
-    <footer class="flex items_center flex_column">
+    <footer class="flex items_center flex_column relative">
         <div class="info flex justify_content">
             <section>
                 <h3>Get In Touch</h3>
@@ -484,7 +483,15 @@
                 </p>
             </div>
         </div>
+        <!-- <a href="#my_header" class="up_btn flex items_center center">
+            <i class="fa-solid fa-angles-up"></i>
+        </a> -->
+        <button onclick="scrollToTop()" class="up_btn flex items_center center">
+            <i class="fa-solid fa-angles-up"></i>
+        </button>
     </footer>
+
+    <script src="./js/main.js"></script>
 </body>
 
 </html>
