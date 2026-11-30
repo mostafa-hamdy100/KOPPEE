@@ -11,7 +11,7 @@
 </head>
 
 <body>
-    <header class="header flex flex_column">
+    <header class="header relative flex flex_column">
         <div class="navbar flex justify_content items_center">
             <div class="logo_word">
                 <p class="logo">KOPPEE</p>
@@ -31,9 +31,6 @@
             <div class="hero_subtitle">We Have Been Serving</div>
             <div class="hero_title">COFFEE</div>
             <div class="hero_date">* SINCE 1950 *</div>
-        </div>
-        <div class="overlay">
-            <img class="overlay_bottom" src="./img/overlay-bottom.png" alt="overlay">
         </div>
     </header>
     <section class="about_sevices relative">
@@ -165,7 +162,7 @@
             </div>
         </section>
     </section>
-    <section class="sale flex items_center center">
+    <section class="sale relative flex items_center center">
         <div class="container flex align_text flex_column justify_content items_center">
             <p class="sale_per">50% OFF</p>
             <p class="sale_day">Sunday Special Offer</p>
@@ -181,8 +178,7 @@
             <div class="container flex flex_column align_text items_center">
                 <div class="v_arrow"></div>
                 <p class="menu_title">Menu & Pricing</p>
-                <p class="menu_subtitle">Competitive Pricing
-                <p>
+                <p class="menu_subtitle">Competitive Pricing</p>
             </div>
         </section>
         <section class="pricing flex">
@@ -274,6 +270,221 @@
                 </div>
             </div>
         </section>
+    </section>
+    <section class="booking">
+        <div class="container flex items_center">
+            <div class="booking_desc">
+                <div class="booking_info flex justify_content flex_column">
+                    <p class="booking_sale">30% OFF</p>
+                    <b>
+                        <caption>For Online Reservation</caption>
+                    </b>
+                    <p class="booking_text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quae
+                        distinctio, mollitia id repellat aliquid cum placeat magnam error similique doloremque</p>
+                    <ul class="flex flex_column">
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Lorem ipsum dolor sit amet
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Lorem ipsum dolor sit amet
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Lorem ipsum dolor sit amet
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="booking_form">
+                <form class="flex items_center flex_column">
+                    <p class="form_text">Book Your Table</p>
+                    <input type="text" id="name" name="name" placeholder="name">
+                    <input type="email" id="email" placeholder="email" autocomplete="email">
+                    <input type="text" placeholder="Date">
+                    <input type="text" placeholder="Time">
+                    <input type="number" placeholder="Person">
+                    <button type="submit">Book Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="clients_heading">
+        <section class="testimonials">
+            <div class="container flex flex_column align_text items_center">
+                <div class="v_arrow"></div>
+                <p class="testimonials_title">Testimonials</p>
+                <p class="testimonials_subtitle">Our clients Say
+                <p>
+            </div>
+        </section>
+        <section class="clients_desc">
+            <div class="container flex items_center justify_content flex_column">
+                <div class="client_sec flex justify_content">
+                    <div class="customer flex flex_column">
+                        <div class="cleint flex items_center">
+                            <div class="cust_photo">
+                                <img src="./img/testimonial-4.jpg" alt="person">
+                            </div>
+                            <div class="cust_desc flex flex_column justify_content items_center">
+                                <div class="client_desc">
+                                    <p class="client_name">Client Name</p>
+                                    <p class="clients_jub"><i>Profession</i></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="cleint_comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo
+                                explicabo eveniet, harum molestias iure id vitae. Eaque temporibus reiciendis
+                                incidunt
+                                vitae. Corporis obcaecati</p>
+                        </div>
+                    </div>
+                    <div class="customer flex flex_column">
+                        <div class="cleint flex items_center">
+                            <div class="cust_photo">
+                                <img src="./img/testimonial-1.jpg" alt="person">
+                            </div>
+                            <div class="cust_desc flex flex_column justify_content items_center">
+                                <div class="client_desc">
+                                    <p class="client_name">Client Name</p>
+                                    <p class="clients_jub"><i>Profession</i></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="cleint_comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo
+                                explicabo eveniet, harum molestias iure id vitae. Eaque temporibus reiciendis
+                                incidunt
+                                vitae. Corporis obcaecati</p>
+                        </div>
+                    </div>
+                    <div class="customer flex flex_column">
+                        <div class="cleint flex items_center">
+                            <div class="cust_photo">
+                                <img src="./img/testimonial-2.jpg" alt="person">
+                            </div>
+                            <div class="cust_desc flex flex_column justify_content items_center">
+                                <div class="client_desc">
+                                    <p class="client_name">Client Name</p>
+                                    <p class="clients_jub"><i>Profession</i></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="cleint_comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo
+                                explicabo eveniet, harum molestias iure id vitae. Eaque temporibus reiciendis
+                                incidunt
+                                vitae. Corporis obcaecati</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper flex justify_content items_center">
+                    <div class="swipe_1"></div>
+                    <div class="swipe"></div>
+                    <div class="swipe"></div>
+                    <div class="swipe"></div>
+                </div>
+            </div>
+        </section>
+    </section>
+    <footer class="flex items_center flex_column">
+        <div class="info flex justify_content">
+            <section>
+                <h3>Get In Touch</h3>
+                <ul>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </a>
+                        <span>123Street, New York, USA</span>
+                    </li>
+                    <li>
+                        <a href="">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                        <span>+20 10 100 57 377</span>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <span>info@gmail.com</span>
+                    </li>
+                </ul>
+            </section>
+            <section>
+                <h3>Follow Us</h3>
+                <ul>
+                    <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui nulla a in
+                        quia numquam iusto</li>
+                    <li class="flex justify_content">
+                        <a href="#">
+                            <div class="platform flex justify_content items_center">
+                                <i class="fa-brands fa-twitter"></i>
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="platform flex justify_content items_center">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="platform flex justify_content items_center">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="platform flex justify_content items_center">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+            <section>
+                <h3>Open Hours</h3>
+                <ul>
+                    <li>
+                        <p class="week_days">MONDAY-FRIDAY</p>
+                        <p>8:00AM-8:00PM</p>
+                    </li>
+                    <li>
+                        <p class="weekend_days">SATURDAY-SUNDAY</p>
+                        <p>2:00 AM-8:00 PM</p>
+                    </li>
+                </ul>
+            </section>
+            <section class="selleter_sec">
+                <h3>NEWSELLETER</h3>
+                <ul>
+                    <li>
+                        <div>
+                            <p class="newselleter_text">Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="flex items_center">
+                            <input type="email" id="email" autocomplete="email" placeholder="Your Email">
+                            <button type="submit">Sign Up</button>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </div>
+        <hr>
+        <div class="footer_buttom flex justify_content align_text flex_column">
+            <div class="flex justify_content align_text items_center flex_column">
+                <p>Copyright <i class="fa-regular fa-copyright"></i>
+                    <span class="domain">Domain</span>.All Rights Reserved.
+                </p>
+                <p>Designed by
+                    <span class="sasa">Eng. SASA</span>
+                </p>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
